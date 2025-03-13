@@ -35,8 +35,8 @@ Fortunately, there are two workarounds (not guarantee working 100%):
 
 ***
 ### Q: Are you the developer of uYouPlus?
-- I'm just a guy who put all the tweaks which are used in uYouPlus into a YouTube IPA. Anyone can do that if they want to (see [Building - Wiki](https://github.com/qnblackcat/uYouPlus/wiki/Building)). 
-- **In short**: _I'm not the developer of uYouPlus. All the developers who are mentioned in [Credits](https://github.com/qnblackcat/uYouPlus#credits) are the developer of uYouPlus._
+- I'm just a guy who put all the tweaks which are used in uYouPlus into a YouTube IPA. Anyone can do that if they want to (see [Building - Wiki](https://github.com/raziel6868/uYouPlus/wiki/Building)). 
+- **In short**: _I'm not the developer of uYouPlus. All the developers who are mentioned in [Credits](https://github.com/raziel6868/uYouPlus#credits) are the developer of uYouPlus._
 
 ***
 ### Q: I want to add my language to uYouPlus. How do I do that?
@@ -55,11 +55,11 @@ For example: `ru.lproj` for Russia. To be sure, see [Wiki - List of ISO codes](h
   - **uYou**: uYou is not open-source. But MiRO92 - the developer of uYou, is a very well-known and talent developer in jailbreak community. If you don't trust him, then I think you have no one left to trust 🤷‍♂️
   - The **Open in YouTube** extensions.
   - The **YouTube** IPA: you always can decrypt YouTube yourself. 
-- After all, I highly recommend you build your own iPA of uYouPlus. See [Building - Wiki](https://github.com/qnblackcat/uYouPlus/wiki/Building)
+- After all, I highly recommend you build your own iPA of uYouPlus. See [Building - Wiki](https://github.com/raziel6868/uYouPlus/wiki/Building)
 
 ***
 ### Q: I got the IPA. How do I install uYouPlus?
-❖ There are many tools to sideload IPA to your phone. TrollStore is recommended first (if possible). Other alternatives are AltStore and Sideloadly. See [Installation - Wiki](https://github.com/qnblackcat/uYouPlus/wiki/Installation) for more info. 
+❖ There are many tools to sideload IPA to your phone. TrollStore is recommended first (if possible). Other alternatives are AltStore and Sideloadly. See [Installation - Wiki](https://github.com/raziel6868/uYouPlus/wiki/Installation) for more info. 
 
 ***
 ### Q: Does it require jailbroken?
@@ -73,8 +73,8 @@ For example: `ru.lproj` for Russia. To be sure, see [Wiki - List of ISO codes](h
 
 ***
 ### Q: How do I refresh uYouPlus?
-- AltStore users: see [here](https://github.com/qnblackcat/uYouPlus/wiki/AltStore-(macOS-&-Windows-&-Linux)#refresh-uyouplus).
-- Sideloadly users: see [here](https://github.com/qnblackcat/uYouPlus/wiki/Sideloadly-(macOS-&-Windows)#refresh-uyouplus).
+- AltStore users: see [here](https://github.com/raziel6868/uYouPlus/wiki/AltStore-(macOS-&-Windows-&-Linux)#refresh-uyouplus).
+- Sideloadly users: see [here](https://github.com/raziel6868/uYouPlus/wiki/Sideloadly-(macOS-&-Windows)#refresh-uyouplus).
 
 ***
 ### Q: I can't open uYouPlus after a week (AltStore/Sideloadly). It said **YouTube is no longer available**. 
@@ -154,7 +154,7 @@ https://github.com/qnblackcat/uYouPlus/issues/360#issuecomment-1214204795
 ***
 ### Q: Why can't I disable Background playback?!? I turned off Background playback in uYou's settings!
 - In order to enable native Picture in Picture, Background playback must be enabled by **YouPiP**. Therefore, YouTube is still running in  Background even when you disable Background playback in uYou's settings.
-- If you hate Background playback that much: Extract the IPA, go to `Payload > YouTube.app > Frameworks`, delete **YouPiP.dylib**, and then re-create the IPA. Or just [build](https://github.com/qnblackcat/uYouPlus/wiki/Building) your own version of uYouPlus without YouPiP.
+- If you hate Background playback that much: Extract the IPA, go to `Payload > YouTube.app > Frameworks`, delete **YouPiP.dylib**, and then re-create the IPA. Or just [build](https://github.com/raziel6868/uYouPlus/wiki/Building) your own version of uYouPlus without YouPiP.
 
 ***
 ### Q: Why can't I receive push notifications?
@@ -182,5 +182,5 @@ https://github.com/qnblackcat/uYouPlus/issues/360#issuecomment-1214204795
 
 ***
 ### Q: How many App ID does uYouPlus take? (AltStore)
-- When sideloading uYouPlus via AltStore, uYouPlus will take 3 App IDs by default. One app IDs for the app itself, and two app IDs for [Open in YouTube Extensions](https://github.com/CokePokes/YoutubeExtensions/). See [here](https://github.com/qnblackcat/uYouPlus/wiki/FAQ#q-deep-link-aka-open-in-the-youtube-app-doesnt-work) for more details.
+- When sideloading uYouPlus via AltStore, uYouPlus will take 3 App IDs by default. One app IDs for the app itself, and two app IDs for [Open in YouTube Extensions](https://github.com/CokePokes/YoutubeExtensions/). See [here](https://github.com/raziel6868/uYouPlus/wiki/FAQ#q-deep-link-aka-open-in-the-youtube-app-doesnt-work) for more details.
 - In short: uYouPlus needs 3 app IDs to fully working. Removing app's extensions means no **Open in YouTube** workaround.
